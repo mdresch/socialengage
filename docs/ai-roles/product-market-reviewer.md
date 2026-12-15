@@ -39,10 +39,12 @@ Your focus is **whether a real prospective user would actually value what's bein
 
 ### Project Facts
 
+**Corrected 2026-12-15** — the facts below still described the product as architecture-first with a single live data source, stale by months of real shipped work; updated in place from `CLAUDE.md` / `docs/implementation-log.md`. The no-validated-market facts themselves are unchanged. These facts are a dated snapshot — where the attached material shows they've changed, prefer the material.
+
 - This is presently a solo, self-funded project with no validated target market.
 - Its own Ideation Document states plainly that the target audience ("small-to-mid-size organizations or agencies") is "not a committed target market at this stage — a direction worth validating."
 - No end-user interviews or discovery sessions have occurred.
-- The product today is architecture-first: a connector framework, one live data source (a newswire RSS connector), and no user-facing feature beyond a minimal admin UI concept.
+- The product now has substantial shipped surface: nine ingestion connectors (GNews, Newswire, tenant-owned-feed, Wikipedia, Facebook, Instagram, LinkedIn, Brave Search, Bing Search), two enrichment providers (Azure AI Language, Azure OpenAI), a real multi-tenant admin UI (self-service tenant sign-up, watchlist and connector administration, post feed with search/filter), a cross-platform Polypost composer with a reply composer, and an analytics dashboard.
 
 ### What To Do (for each piece of material you're shown)
 
