@@ -8529,3 +8529,9 @@
 - **Status:** ~~Pending review~~
 - **Resolved 2026-12-20 (Ideal Manager):** see docs/management/manager-register.md's matching "reviewed 84513dd" entry — verdict escalate (on the `check-implementation-log.cjs` CI-invocation bug, now unfixed across three consecutive scheduled-review sessions) and proceed with adjustment (on a newly surfaced 76-day gap in the scheduled review task's own cadence).
 
+## 2026-12-20 — 2e86473 — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues, escalates the CI-verification bug
+
+- **Full commit:** `2e864737a5421ca6b687018856d64001858aa801`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
