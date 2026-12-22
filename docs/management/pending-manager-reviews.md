@@ -8529,3 +8529,9 @@
 - **Status:** ~~Pending review~~
 - **Resolved 2026-12-22 (Ideal Manager):** see docs/management/manager-register.md's matching "reviewed 84513dd" entry — verdict escalate: the commit itself remains clean, but 78 days with nothing merged to `main` has let 43 duplicate "Scheduled doc review" PRs and 17 unreviewed Dependabot PRs pile up unattended, and the `check-implementation-log.cjs` CI bug this register flagged twice before is still unfixed. Three concrete recommendations given; none executed unilaterally here.
 
+## 2026-12-22 — 192cf8d — docs(review): scheduled four-role review — clears the single remaining entry in each queue; Ideal Manager escalates a 78-day unmerged-PR backlog
+
+- **Full commit:** `192cf8dad1fb6d6ca14221ff56886fe4fc66e8f8`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
