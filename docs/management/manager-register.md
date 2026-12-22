@@ -1503,3 +1503,9 @@
 3. **Triage the 17 Dependabot PRs by security relevance, not in review-PR order.** A dependency bump carrying a real advisory should not wait behind 43 duplicate documentation PRs simply because both are "just another open PR" — recommend a separate, short pass (outside this role's own chartered scope to execute, but worth naming here) to merge or dismiss each one deliberately.
 
 **Resolves:** docs/management/pending-manager-reviews.md's 2026-10-05 entry for `84513dd`.
+
+---
+
+## 2026-12-22 — addendum to the entry immediately above — GitHub's own Dependabot alert count, surfaced by this session's own `git push`
+
+Not a new commit review — a short, append-only addendum recording a harder number for the "triage the Dependabot PRs by security relevance" recommendation above, surfaced incidentally: pushing this pass's own branch returned GitHub's standard post-receive notice, verbatim: **"GitHub found 110 vulnerabilities on mdresch/socialengage's default branch (13 critical, 26 high, 59 moderate, 12 low)."** This is GitHub's own Dependabot alert count for `main` as of today, not an estimate by this role. It confirms and sharpens the entry above: the 17 open Dependabot PRs are not routine version bumps sitting in a queue by habit — at least some of the 13 critical and 26 high-severity alerts are very plausibly still open against `main` specifically because the PRs that would close them have sat unmerged for weeks. This does not change the verdict (still **escalate**) or the recommended actions above; it gives action (3) — "triage the Dependabot PRs by security relevance" — a concrete, GitHub-sourced severity count to prioritize against rather than treating all 17 as equally deferrable. Recommend this number, not just "17 open PRs," be the one Menno sees first.
