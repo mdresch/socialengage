@@ -8342,3 +8342,9 @@
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** Pending review
 
+## 2026-12-22 — 9179952 — docs(management): addendum — GitHub reports 110 open vulnerabilities (13 critical, 26 high) on main
+
+- **Full commit:** `9179952bb7c0ff15fc9ddf59029f2833e988dee5`
+- **Files touched:** docs/management/manager-register.md
+- **Status:** Pending review
+
