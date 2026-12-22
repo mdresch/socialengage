@@ -125,5 +125,18 @@
 
 - **Full commit:** `84513dd0966477038a9bb2c819e0b88e1ea81769`
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- ~~**Status:** Pending review~~
+- **Resolved 2026-12-22 (Personal Development Reviewer):** No skill-relevant change observed in this commit. `git show 84513dd` confirms this is the prior scheduled review's own queue-clearing completion commit — the manager register and four queue files only, no `social-listening-core/src`, `social-listening-admin/src`, contract, or ADR content. Consistent with this file's own established precedent for the same commit shape (see the already-resolved 709444b, 64b6263, 92f685c, 1a77209, de6ba57 entries above), no Skills Inventory, Learning Goals, or Progress Notes change was made to `docs/ai-roles/developer-learning-plan.md`. For awareness only, not actioned here (squarely Ideal Manager/Documentation Steward territory): today's review found that `main` has had zero commits in the 78 days since this commit landed, during which 43 duplicate "Scheduled doc review" PRs and 17 Dependabot dependency-bump PRs accumulated unmerged, and the `check-implementation-log.cjs` CI-verification bug flagged on 2026-09-27 and 2026-10-05 is still unfixed — see `docs/management/manager-register.md`'s matching 2026-12-22 entry for the full finding and recommendations. None of this reflects a developer skill event; it is a process/pipeline-health observation about the review automation itself.
+
+## 2026-12-22 — 192cf8d — docs(review): scheduled four-role review — clears the single remaining entry in each queue; Ideal Manager escalates a 78-day unmerged-PR backlog
+
+- **Full commit:** `192cf8dad1fb6d6ca14221ff56886fe4fc66e8f8`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
+## 2026-12-22 — 9179952 — docs(management): addendum — GitHub reports 110 open vulnerabilities (13 critical, 26 high) on main
+
+- **Full commit:** `9179952bb7c0ff15fc9ddf59029f2833e988dee5`
+- **Files touched:** docs/management/manager-register.md
 - **Status:** Pending review
 

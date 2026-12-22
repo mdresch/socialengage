@@ -8334,5 +8334,17 @@
 
 - **Full commit:** `84513dd0966477038a9bb2c819e0b88e1ea81769`
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** ~~Pending review~~ **Reviewed 2026-12-22 (Learning & Development Writer, scheduled queue pass):** No user-facing change — nothing to document. `git show 84513dd` confirms every touched file is governance bookkeeping (the manager register and the four pending-review queues); no `social-listening-admin` route, screen, or endpoint, and no change to any of `docs/manuals/system-admin-manual.md`, `docs/manuals/tenant-admin-manual.md`, or `docs/manuals/user-manual.md` is implicated or needed. `main` has had zero further commits since this one landed (2026-10-05), so there is also nothing newly shipped in the 78 days since to check the three manuals against — their existing "Current coverage" notes remain accurate as last updated.
+
+## 2026-12-22 — 192cf8d — docs(review): scheduled four-role review — clears the single remaining entry in each queue; Ideal Manager escalates a 78-day unmerged-PR backlog
+
+- **Full commit:** `192cf8dad1fb6d6ca14221ff56886fe4fc66e8f8`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
+## 2026-12-22 — 9179952 — docs(management): addendum — GitHub reports 110 open vulnerabilities (13 critical, 26 high) on main
+
+- **Full commit:** `9179952bb7c0ff15fc9ddf59029f2833e988dee5`
+- **Files touched:** docs/management/manager-register.md
 - **Status:** Pending review
 
