@@ -1506,3 +1506,9 @@
 4. **New, added by this entry: look at `#101` and `#102` on their own merits.** They are real proposed content changes, not housekeeping or dependency noise, and the backlog's sheer size risks them getting lost inside it rather than reviewed for what they actually say.
 
 **Resolves:** docs/management/pending-manager-reviews.md's 2026-10-05 entry for `84513dd`.
+
+---
+
+## 2026-12-23 — addendum to the entry immediately above — GitHub's own Dependabot alert count has gone up, not held steady, since yesterday's branch reported it
+
+Not a new commit review — a short, append-only addendum, in the same spirit as the `-2026-12-22` branch's own addendum to its matching entry. This entry above already flagged that it could not re-confirm the Dependabot alert severity count via API (`403 Resource not accessible by integration`) and declined to restate the `-22` branch's one-day-old number as freshly verified. Pushing this pass's own branch just now answered the question anyway, incidentally, the same way it did for the `-22` branch: GitHub's standard post-receive notice, verbatim, on `git push` of `docs-review/2026-12-23` — **"GitHub found 113 vulnerabilities on mdresch/socialengage's default branch (13 critical, 27 high, 61 moderate, 12 low)."** That is up from the 110 (13 critical, 26 high, 59 moderate, 12 low) the `-22` branch reported one day earlier — **+3 total, +1 high, +2 moderate, critical unchanged, in 24 hours.** This is real, GitHub-sourced evidence that the "18 open dependency-bump PRs" finding above is not a static backlog quietly waiting its turn — the underlying alert count is actively growing while those PRs sit unmerged, which sharpens recommendation 3 above from "deferrable but real" to "actively compounding." Does not change the verdict (still **escalate**) or the four recommendations; gives Menno a second, independently-measured data point confirming the direction rather than just the yesterday's single snapshot.
