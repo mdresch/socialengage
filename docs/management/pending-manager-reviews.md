@@ -8526,5 +8526,18 @@
 
 - **Full commit:** `84513dd0966477038a9bb2c819e0b88e1ea81769`
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** ~~Pending review~~
+- **Resolved 2026-12-23 (Ideal Manager):** see docs/management/manager-register.md's matching "reviewed 84513dd — day 79" entry — verdict **escalate**. The commit itself is clean; the real finding is that nothing has merged into `main` since it landed on 2026-10-05, and a 44-PR duplicate-review backlog plus 18 unreviewed dependency PRs have accumulated in the 79 days since.
+
+## 2026-12-23 — 0aeaca7 — docs(review): scheduled four-role review — clears the single remaining entry in each queue; Ideal Manager escalates a 79-day unmerged-PR backlog
+
+- **Full commit:** `0aeaca7b607a5bbe67186c746709ebc247c094c5`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
+## 2026-12-23 — fca6a54 — docs(management): addendum — GitHub reports 113 open vulnerabilities (13 critical, 27 high), up from 110 yesterday
+
+- **Full commit:** `fca6a54a45c9a38a5291f947dfe61254ae1f214d`
+- **Files touched:** docs/management/manager-register.md
 - **Status:** Pending review
 
