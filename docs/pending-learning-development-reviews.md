@@ -8342,3 +8342,9 @@
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** Pending review
 
+## 2026-12-23 — fca6a54 — docs(management): addendum — GitHub reports 113 open vulnerabilities (13 critical, 27 high), up from 110 yesterday
+
+- **Full commit:** `fca6a54a45c9a38a5291f947dfe61254ae1f214d`
+- **Files touched:** docs/management/manager-register.md
+- **Status:** Pending review
+
