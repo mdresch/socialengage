@@ -1502,3 +1502,7 @@
 4. Close out `check-implementation-log.cjs` today — apply the two-line fix (an explicit `IMPL_LOG_PATH`, or run it from each repo's own root per its original docstring) or write an explicit, dated acceptance of the gap into `Uncertainty-Management-Plan.md`'s own risk register. An eighth flag with no owner is the one outcome every single prior entry on this topic asked this register to avoid.
 
 **Resolves:** docs/management/pending-manager-reviews.md's 2026-10-05 entry for `84513dd`.
+
+## 2026-12-24 — addendum — GitHub reports 114 open vulnerabilities (13 critical, 27 high, 62 moderate, 12 low), up from 113 yesterday
+
+This session's own `git push` of the branch carrying the entry above returned GitHub's Dependabot notice directly: **114 open vulnerabilities on `main`** (13 critical, 27 high, 62 moderate, 12 low) — one more moderate than the 113 (13/27/61/12) the 2026-12-23 branch reported pushing 24 hours earlier. The count keeps moving in the wrong direction while the 10 open dependency-bump PRs that would address at least some of it sit unreviewed, per the fourteen-section entry above. Not a new finding — folded into that entry's own recommendation 3 rather than opening a separate escalation for one number's daily drift.
