@@ -8529,3 +8529,9 @@
 - **Status:** ~~Pending review~~
 - **Resolved 2026-12-24 (Ideal Manager):** see docs/management/manager-register.md's matching "the commit itself is clean; the real decision is an 80-day, un-merged review pipeline" entry — verdict escalate.
 
+## 2026-12-24 — c7fcaa8 — docs(review): scheduled four-role review — clears the single remaining entry in each queue, re-verifies and escalates the 80-day main-merge backlog
+
+- **Full commit:** `c7fcaa889d7ead559f90d9fc4f0d9543e7b477ab`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
