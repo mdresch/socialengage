@@ -8343,3 +8343,9 @@
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** Pending review
 
+## 2026-12-24 — e159a13 — docs(management): addendum — GitHub reports 114 open vulnerabilities (13 critical, 27 high, 62 moderate, 12 low), up from 113 yesterday
+
+- **Full commit:** `e159a13d8bf16d96a891e563d042bf8c529770af`
+- **Files touched:** docs/management/manager-register.md
+- **Status:** Pending review
+
