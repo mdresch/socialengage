@@ -8334,5 +8334,11 @@
 
 - **Full commit:** `84513dd0966477038a9bb2c819e0b88e1ea81769`
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** ~~Pending review~~ **Reviewed 2026-12-25 (Learning & Development Writer, scheduled queue pass):** No user-facing change — nothing to document. This is the prior scheduled review's own completion commit: a Documentation Steward meta-review of `de6ba57`, an Ideal Manager register entry and queue resolutions, and matching Learning & Development/Personal Development Reviewer queue bookkeeping. None of `docs/manuals/system-admin-manual.md`, `docs/manuals/tenant-admin-manual.md`, or `docs/manuals/user-manual.md` is touched, and nothing in the diff describes a `social-listening-admin` screen, route, or end-user-visible behavior for any identity tier.
+
+## 2026-12-25 — c731606 — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues after an 81-day gap
+
+- **Full commit:** `c73160681ac37eb313d8a9e77a215e623d4db160`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** Pending review
 
