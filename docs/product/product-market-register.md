@@ -57,3 +57,31 @@
    **Possible solution:** none needed
 
 ---
+## 2026-12-15 — reviewed pending Stories 19.4/19.5 (RAG search/ask refinements)
+
+**Invocation context:** manual-path run at Menno's direct request ("could we use the product & market fit prompt?"), prompt block as corrected 2026-12-15 in `docs/ai-roles/product-market-reviewer.md`. **Model caveat, stated plainly:** this run was executed by an LLM session embedded in Menno's own Claude-based tooling, not by the Mistral-hosted or Foundry agent — zero epistemic diversity against the project's own internal reasoning, the exact weakness the roster's provider-spread exists to avoid. Treat every judgment below as a design-time first pass to be re-run through the Mistral/Foundry path, not a validated external review. This is the first real review logged in this register (the 2026-08-06 entry above was its first).
+
+**Material note:** the "pending story" set turned out to be nearly empty — Stories 6.39–6.41, 8.8, and the Epic 10–18 stories still marked "Ready" all carry `**Built:**` fields (several with Documentation Steward corrections confirming blanket-stamp drift). The only genuinely unbuilt stories are 19.4 and 19.5, both thin stubs whose source ADRs (ADR-0139, ADR-0140) are 4-line authorizations refining the already-built RAG search/ask feature (Stories 9.10/9.11, built 2026-08-27). That thinness shapes the findings below. Story 3.7 was also checked: Retired 2026-08-07, superseded by the built Story 3.8.
+
+1. **Decision/Feature:** Story 19.5 — RAG UI/UX streaming and citation popover refinements (SSE token rendering, interactive citation pill locks; ADR-0140)
+   **Judgment:** would-notice-valuable
+   **Reasoning:** "Ask your monitored conversation a question" is the rare feature in this backlog a non-expert tenant user hits without training — and its perceived quality is almost entirely latency and trust. Token-by-token streaming and visibly anchored citations are how enterprise AI assistants make AI answers feel reliable rather than gimmicky; a blocked spinner over a long wait reads as broken. This is the pending work most likely to change what a real user actually feels.
+   **Competitor baseline:** enterprise suites ship AI assistants with streaming responses and source attribution as standard; a non-streaming, unanchored answer would feel a generation behind.
+   **User-first risk:** low at the feature layer — but 19.4/19.5 have no acceptance criteria at all, so "refinement" could silently expand into a rebuild. Nothing here is validated by any user; "valuable" is hypothesis, not evidence.
+   **Possible solution:** before building, write Story 19.5's ACs around a demo script: the exact three questions a prospect would ask on their first day, streamed, with citations landing on real posts — and make "the demo works end-to-end" the story's done condition.
+
+2. **Decision/Feature:** Story 19.4 — RAG search/ask endpoint namespace resolution at query dispatch, zero cross-namespace vector traversal (ADR-0139)
+   **Judgment:** wouldnt-notice
+   **Reasoning:** this is isolation hardening of an already-shipped capability — no tenant will ever perceive it, and that is correct: it protects the thing they'd feel betrayed over, not the thing they use. Its value is in the sales/security conversation ("vector data is database-enforced tenant-isolated"), not the UX.
+   **Competitor baseline:** none identified at the UX layer — this is invisible infrastructure.
+   **User-first risk:** none at the feature layer; the risk is sequencing, not substance (see finding 3).
+   **Possible solution:** none needed as UX work — but capture the isolation guarantee as one line in security/pitch material, since it is a genuinely strong, already-true claim most narrow competitors cannot make.
+
+3. **Decision/Feature:** the sequencing of the Epic 19 refinement batch itself (polishing RAG ask) against the product's zero-validated-tenant state
+   **Judgment:** would-notice-neutral
+   **Reasoning:** no prospective tenant will notice any of this while nothing stands between them and their first insight — there is no onboarding journey, no guided first-watchlist-to-answer path, and no end-user interview has ever occurred. The RAG capability is built; refining it further optimizes the demo, not the funnel.
+   **Competitor baseline:** every aggregator onboards new tenants with a template/setup wizard and a "first value in under 10 minutes" path; SocialEngage's equivalent journey is undesigned.
+   **User-first risk:** the recurring one for this project — architecture-first momentum. Two more RAG stories are cheap, but they are the latest in a long series serving a capability no real user has ever touched.
+   **Possible solution:** make the next non-refinement story a self-serve first-run path (sign-up → first watchlist → first digest or first RAG answer), even a thin one — it is the single change that would make every existing feature reviewable by a real prospective tenant instead of a hypothesis.
+
+---
