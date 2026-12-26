@@ -8536,3 +8536,9 @@
 - **Status:** ~~Pending review~~
 - **Resolved 2026-12-26 (Ideal Manager):** see docs/management/manager-register.md's matching "reviewed c731606" entry — verdict proceed; the open `check-implementation-log.cjs` CI-bug flag is deliberately not repeated here a fourth time in the same standalone form, per this register's own 2026-12-25 recommendation.
 
+## 2026-12-26 — e61f83c — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `e61f83c83ac10c6a200f79000d8fa6ee73da4c4a`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
