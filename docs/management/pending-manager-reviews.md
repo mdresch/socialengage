@@ -8535,3 +8535,9 @@
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** ~~Pending review~~ **Resolved 2026-12-28 (Ideal Manager):** see docs/management/manager-register.md's matching "reviewed c731606" entry — verdict proceed.
 
+## 2026-12-28 — a71e54c — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `a71e54cd5483391390fdc7f57de3f5dd90eaa430`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+

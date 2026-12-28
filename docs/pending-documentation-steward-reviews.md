@@ -7337,3 +7337,9 @@
 - **Checked for a queue-pipeline gap in the three commits between `c731606` and this pass's own starting point (`4cbb2bf`, `f79763f`, `498b3ea`):** none found. `4cbb2bf` ("sync post-commit queue bookkeeping for c731606") touches exactly the five-file `BOOKKEEPING_FILES` set (`scripts/git-hooks/post-commit:49`) — correctly skipped from queuing by the hook's own `ONLY_TOUCHES_BOOKKEEPING` guard. `f79763f` ("sync time tracking for 4cbb2bf") touches only `docs/time-tracking.md`, also within that set — correctly skipped. `498b3ea` is a GitHub-UI merge of PR #111 (Menno's own merge), which runs no local git hook at all — the same already-established non-issue this queue's own `de6ba57`/`84513dd` entries already distinguished from a real local merge. No action needed; recorded here only so a future pass doesn't re-derive this from scratch.
 - **Confirmed no drift-relevant file changed in the 2026-12-25→2026-12-28 gap:** `git log c731606..HEAD -- docs/adr/ docs/user-stories/ docs/implementation-plan.md '*/SKILL.md' docs/implementation-log.md 'docs/project docs/'` returns nothing — the only commits in that window are the three bookkeeping/merge commits above. A short, quiet gap, nothing stale to correct.
 
+## 2026-12-28 — a71e54c — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `a71e54cd5483391390fdc7f57de3f5dd90eaa430`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
