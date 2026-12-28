@@ -132,5 +132,12 @@
 
 - **Full commit:** `c73160681ac37eb313d8a9e77a215e623d4db160`
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** ~~Pending review~~
+- **Resolved 2026-12-28 (Personal Development Reviewer):** No skill-relevant change observed in this commit. `git show c731606` confirms this is the prior scheduled review's own completion commit: a Documentation Steward meta-review of `84513dd`, an Ideal Manager Decision Evaluator register entry (verdict proceed, revising how the long-open `check-implementation-log.cjs` CI-bug flag should be handled rather than repeating it a fourth time), and matching Learning & Development/Personal Development Reviewer queue resolutions. No `social-listening-core/src`, `social-listening-admin/src`, or contract-file change; no new technology, library, or architectural pattern introduced; no ADR Decision/Consequences text authored. Per the charter's "do not count: routine governance commits... documentation corrections with no new code" rule and the established precedent for this exact commit shape (see this file's already-resolved 709444b, 64b6263, 92f685c, de6ba57, and 84513dd entries above), no Skills Inventory, Learning Goals, or Progress Notes change was made to `docs/ai-roles/developer-learning-plan.md`. Worth naming for awareness, not actioned here (Ideal Manager/Documentation Steward territory): the register's own handling of the CI-bug flag is itself a small process-improvement worth noting as a pattern — rather than repeating an unproductive recommendation a fourth time, it adjusted to ask for an explicit decision instead. That is a management-process observation, not a developer technical-skill signal, so it stays out of the learning plan.
+
+## 2026-12-28 — a71e54c — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `a71e54cd5483391390fdc7f57de3f5dd90eaa430`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** Pending review
 
