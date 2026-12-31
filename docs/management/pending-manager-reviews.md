@@ -8536,3 +8536,9 @@
 - **Status:** ~~Pending review~~
 - **Resolved 2026-12-31 (Ideal Manager):** see docs/management/manager-register.md's matching "reviewed c731606" entry — verdict proceed on the commit itself; the thrice-flagged `check-implementation-log.cjs` CI-bug is deliberately not repeated a fourth time in full — carried forward as an open item awaiting Menno's own explicit accept/fix call, per the handling this register already settled on 2026-12-25.
 
+## 2026-12-31 — 00ebbf7 — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `00ebbf743be6c42411b9874232b3c0f9e56eedda`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+

@@ -7336,3 +7336,9 @@
 - **Also checked, since only three commits landed between `84513dd` and this commit's own predecessor pass:** `git log c731606..HEAD` shows exactly three commits since `c731606` itself — `4cbb2bf` (post-commit bookkeeping for `c731606`) and `f79763f` (matching time-tracking sync), both correctly skipped from queuing by `scripts/git-hooks/post-commit`'s own `ONLY_TOUCHES_BOOKKEEPING`/`SKIP_TIME_LOG` guards since their diffs are exactly the bookkeeping fileset; and `498b3ea`, the GitHub-UI merge of PR #111 (this same prior review's own PR), which never runs a local hook at all — the same non-issue this queue's `de6ba57` and `84513dd` entries above already distinguished from a real local merge. No queue-pipeline gap; no drift introduced in the six days since.
 - **The thrice-flagged `docs/templates/check-implementation-log.cjs` CI-invocation bug re-checked directly against current `HEAD`:** both the script's `LOG_PATH` default (`docs/templates/check-implementation-log.cjs:28-29`, `path.join(REPO_ROOT, '..', ...)`) and the workflow step (`ci.yml:104-114`, still `working-directory: .`, no `IMPL_LOG_PATH`) remain byte-for-byte unchanged since first flagged on 2026-09-27. Still outside this role's chartered file scope. Per the Ideal Manager's own 2026-12-25 register entry, this register already decided not to re-flag it a fourth time in the same unadorned form — not repeated in full here either; see that role's matching entry below for how it is carried forward this pass.
 
+## 2026-12-31 — 00ebbf7 — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `00ebbf743be6c42411b9874232b3c0f9e56eedda`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
