@@ -8342,3 +8342,9 @@
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** ~~Pending review~~ **Reviewed 2027-01-02 — no user-facing change, nothing to document.** Pure internal governance/traceability bookkeeping (a prior scheduled review's own completion commit, appending a manager-register entry and resolving queue entries) — touches none of `docs/manuals/system-admin-manual.md`, `tenant-admin-manual.md`, or `user-manual.md`'s territory, and ships nothing in `social-listening-admin/` or `social-listening-core/` for any identity tier to use.
 
+## 2027-01-02 — d4082c8 — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `d4082c8c2ef6f81a5a4f85507adb0cce2f3c7af8`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+

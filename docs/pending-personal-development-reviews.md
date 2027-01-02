@@ -134,3 +134,9 @@
 - **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
 - **Status:** ~~Pending review~~ **Resolved 2027-01-02 (Personal Development Reviewer):** No skill-relevant change observed in this commit. Routine governance/traceability bookkeeping (a prior scheduled review's own completion commit, appending a manager-register entry and resolving queue entries) — no `src/`, contract, or ADR content; no new technology, library, or architectural pattern introduced. Per the charter's "do not count: routine governance commits... documentation corrections with no new code" rule and the established precedent for this exact commit shape (see this file's already-resolved `709444b`, `64b6263`, `92f685c`, `de6ba57`, and `c731606`-reviewing-`84513dd` entries above), no Skills Inventory, Learning Goals, or Progress Notes change was made to `docs/ai-roles/developer-learning-plan.md`.
 
+## 2027-01-02 — d4082c8 — docs(review): scheduled four-role review — clears the single remaining entry in each of the four queues
+
+- **Full commit:** `d4082c8c2ef6f81a5a4f85507adb0cce2f3c7af8`
+- **Files touched:** docs/management/manager-register.md, docs/management/pending-manager-reviews.md, docs/pending-documentation-steward-reviews.md, docs/pending-learning-development-reviews.md, docs/pending-personal-development-reviews.md
+- **Status:** Pending review
+
